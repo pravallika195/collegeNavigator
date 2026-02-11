@@ -1,0 +1,136 @@
+/* MAIN CONTAINER */
+
+.campus-container {
+  display: flex;
+  height: calc(100vh - 60px);
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* SIDEBAR */
+
+.campus-sidebar {
+  width: 30%;
+  background-color: #f4f6f8;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #ddd;
+}
+
+.campus-category {
+  margin-bottom: 20px;
+}
+
+.campus-category h2 {
+  margin-bottom: 10px;
+  color: #0a1f44;
+  font-size: 18px;
+}
+
+/* LIST ITEMS */
+
+.campus-category ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.campus-category p {
+  margin: 6px 0;
+  padding: 6px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.campus-category p:hover {
+  background-color: #e0e6f0;
+  font-weight: 500;
+}
+
+/* DISPLAY PANEL */
+
+.campus-display {
+  width: 70%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eef1f5;
+  font-size: 22px;
+  color: #333;
+  text-align: center;
+}
+
+/* TITLE */
+
+.campus-container h1 {
+  position: absolute;
+  top: 70px;
+  left: 35%;
+  transform: translateX(-50%);
+  font-size: 24px;
+  color: #0a1f44;
+}
+@media (max-width: 768px) {
+  .campus-container {
+    flex-direction: column;
+  }
+  .campus-sidebar, .campus-display {
+    width: 100%;
+    height: 50vh;
+  }
+  .campus-container h1 {
+    left: 50%;
+  }
+}
+/* SIDEBAR */
+
+.campus-sidebar {
+  width: 30%;
+  background-color: #f4f6f8;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #ddd;
+}
+
+/* CATEGORY TITLE (clickable) */
+
+.category-title {
+  padding: 10px;
+  background-color: #0a1f44;
+  color: white;
+  margin-bottom: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+/* DROPDOWN LIST */
+
+.category-list {
+  list-style: none;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+
+.category-list li {
+  padding: 6px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.category-list li:hover {
+  background-color: #e0e6f0;
+  font-weight: 500;
+}
+
+.campus-placeholder {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #0a1f44;
+  background-color: #eef1f5;
+  text-align: center;
+}
